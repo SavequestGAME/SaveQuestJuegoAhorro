@@ -1,0 +1,1507 @@
+
+/* =========================================================
+   SAVE QUEST — GAME PAGE
+   Diseño profesional gaming
+   No modifica navbar, footer ni fondo general
+   ========================================================= */
+
+
+/* =========================================================
+   01. VARIABLES Y CONTENEDORES
+   ========================================================= */
+
+.game-page {
+    --game-blue: #287bff;
+    --game-cyan: #55d6ff;
+    --game-white: #f4f8ff;
+    --game-muted: #99a9c2;
+    --game-border: rgba(119, 169, 255, 0.16);
+    --game-card: rgba(12, 22, 41, 0.88);
+    --game-glow: 0 0 35px rgba(40, 123, 255, 0.16);
+    width: 100%;
+    overflow: hidden;
+    color: var(--game-white);
+}
+
+.game-page section {
+    position: relative;
+    padding: 110px 0;
+    background: transparent;
+}
+
+.game-page .section-container {
+    width: min(1240px, 90%);
+    margin: 0 auto;
+}
+
+.game-page img {
+    display: block;
+    max-width: 100%;
+}
+
+.game-page button,
+.game-page a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.game-page [hidden] {
+    display: none !important;
+}
+
+
+/* =========================================================
+   02. ENCABEZADOS
+   ========================================================= */
+
+.game-section-heading {
+    max-width: 750px;
+    margin-bottom: 45px;
+}
+
+.game-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--game-cyan);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.game-eyebrow::before {
+    content: "";
+    width: 27px;
+    height: 2px;
+    background: var(--game-cyan);
+    box-shadow: 0 0 12px var(--game-cyan);
+}
+
+.game-section-heading h2 {
+    margin-top: 20px;
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(28px, 4vw, 48px);
+    font-weight: 900;
+    line-height: 1.25;
+    letter-spacing: -1.5px;
+}
+
+.game-section-heading h2 span {
+    color: var(--game-cyan);
+}
+
+.game-section-heading p {
+    max-width: 620px;
+    margin-top: 17px;
+    color: var(--game-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* =========================================================
+   03. HERO PRINCIPAL
+   ========================================================= */
+
+.game-hero-section {
+    min-height: 720px;
+    display: flex;
+    align-items: center;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 90px 0 !important;
+}
+
+.game-hero-background {
+    position: absolute;
+    inset: 0;
+    z-index: -3;
+    background:
+        radial-gradient(
+            ellipse at 75% 45%,
+            rgba(27, 108, 225, 0.18),
+            transparent 45%
+        ),
+        linear-gradient(
+            120deg,
+            rgba(5, 12, 27, 0.25),
+            transparent
+        );
+}
+
+.game-hero-glow {
+    position: absolute;
+    z-index: -2;
+    top: 10%;
+    right: 5%;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    background: rgba(0, 143, 255, 0.13);
+    filter: blur(110px);
+}
+
+.game-hero-grid {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: 0.12;
+    background-image:
+        linear-gradient(rgba(85, 214, 255, 0.12) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(85, 214, 255, 0.12) 1px, transparent 1px);
+    background-size: 55px 55px;
+    mask-image: linear-gradient(to bottom, black, transparent 90%);
+}
+
+.game-hero-layout {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.game-hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.game-hero-title {
+    margin-top: 25px;
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(38px, 5vw, 65px);
+    font-weight: 900;
+    line-height: 1.2;
+    letter-spacing: -2.5px;
+}
+
+.game-title-accent {
+    color: var(--game-cyan);
+    text-shadow: 0 0 30px rgba(85, 214, 255, 0.28);
+}
+
+.game-hero-content > p {
+    max-width: 530px;
+    margin-top: 24px;
+    color: var(--game-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.game-hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 32px;
+}
+
+.game-page .primary-button,
+.game-page .secondary-button {
+    min-height: 53px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 22px;
+    border-radius: 9px;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 0.8px;
+    transition: 0.3s ease;
+}
+
+.game-page .primary-button {
+    color: white;
+    border: 1px solid rgba(112, 184, 255, 0.5);
+    background: linear-gradient(110deg, #1766e9, #299cff);
+    box-shadow: 0 10px 30px rgba(26, 106, 241, 0.2);
+}
+
+.game-page .primary-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(40, 123, 255, 0.35);
+    filter: brightness(1.12);
+}
+
+.game-page .secondary-button {
+    color: #dbe8ff;
+    border: 1px solid var(--game-border);
+    background: rgba(255, 255, 255, 0.035);
+}
+
+.game-page .secondary-button:hover {
+    border-color: var(--game-cyan);
+    background: rgba(40, 123, 255, 0.12);
+    transform: translateY(-3px);
+}
+
+.game-hero-stats {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+    margin-top: 48px;
+}
+
+.game-hero-stats div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.game-hero-stats strong {
+    color: var(--game-cyan);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 23px;
+}
+
+.game-hero-stats span {
+    color: var(--game-muted);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+
+/* =========================================================
+   04. IMÁGENES DEL HERO
+   ========================================================= */
+
+.game-hero-visual {
+    position: relative;
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    isolation: isolate;
+}
+
+.game-hero-visual::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 390px;
+    height: 390px;
+    border: 1px solid rgba(85, 214, 255, 0.15);
+    border-radius: 50%;
+    box-shadow:
+        0 0 70px rgba(40, 123, 255, 0.13),
+        inset 0 0 70px rgba(40, 123, 255, 0.08);
+}
+
+.game-hero-character {
+    position: relative;
+    z-index: 1;
+    width: 85%;
+    max-height: 480px;
+    object-fit: contain;
+    filter: drop-shadow(0 25px 40px rgba(0, 0, 0, 0.4));
+    animation: gameCharacterFloat 5s ease-in-out infinite;
+}
+
+.game-app-icon {
+    position: absolute;
+    z-index: 3;
+    top: 10px;
+    left: 5px;
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    border: 2px solid rgba(85, 214, 255, 0.55);
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(40, 123, 255, 0.35);
+}
+
+.game-floating-card {
+    position: absolute;
+    z-index: 4;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 15px 18px;
+    border: 1px solid rgba(85, 214, 255, 0.22);
+    border-radius: 12px;
+    background: rgba(8, 20, 40, 0.92);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.game-floating-card b {
+    color: var(--game-cyan);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.game-floating-card span {
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.game-floating-top {
+    top: 60px;
+    right: -15px;
+}
+
+.game-floating-bottom {
+    bottom: 45px;
+    left: -20px;
+}
+
+
+/* =========================================================
+   05. PANTALLA DE CARGA
+   ========================================================= */
+
+.game-loading-section {
+    padding-top: 65px !important;
+}
+
+.game-loading-visual {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 12px;
+    overflow: hidden;
+    border: 1px solid var(--game-border);
+    border-radius: 22px;
+    background: var(--game-card);
+    box-shadow: var(--game-glow);
+}
+
+.game-loading-visual img {
+    width: 100%;
+    max-height: 520px;
+    object-fit: contain;
+    border-radius: 14px;
+    transition: transform 0.5s ease;
+}
+
+.game-loading-visual:hover img {
+    transform: scale(1.025);
+}
+
+
+/* =========================================================
+   06. PANEL DE JUGADOR
+   ========================================================= */
+
+.game-player-section {
+    padding-top: 80px !important;
+    padding-bottom: 90px !important;
+}
+
+.game-player-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.game-player-grid .game-section-heading {
+    grid-column: 1 / -1;
+    margin-bottom: 15px;
+}
+
+.game-player-card {
+    position: relative;
+    min-height: 170px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    padding: 25px;
+    overflow: hidden;
+    border: 1px solid var(--game-border);
+    border-radius: 16px;
+    background: linear-gradient(145deg, #0e1d35, #091426);
+    transition: 0.35s ease;
+}
+
+.game-player-card::after {
+    content: "";
+    position: absolute;
+    top: -45px;
+    right: -45px;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: rgba(40, 123, 255, 0.11);
+    filter: blur(25px);
+}
+
+.game-player-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(85, 214, 255, 0.4);
+    box-shadow: var(--game-glow);
+}
+
+.game-player-card-icon {
+    color: var(--game-cyan);
+    font-size: 25px;
+}
+
+.game-player-card > span:nth-child(2) {
+    color: var(--game-muted);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.game-player-card strong {
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 25px;
+    font-weight: 900;
+}
+
+
+/* =========================================================
+   07. MAPA DE MISIONES
+   ========================================================= */
+
+.game-map-section {
+    padding-top: 100px !important;
+}
+
+.game-map-image {
+    position: relative;
+    width: 100%;
+    margin: 35px auto 65px;
+    padding: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(85, 214, 255, 0.2);
+    border-radius: 22px;
+    background: rgba(10, 23, 43, 0.85);
+    box-shadow: var(--game-glow);
+}
+
+.game-map-image img {
+    width: 100%;
+    max-height: 550px;
+    object-fit: contain;
+    border-radius: 13px;
+    transition: transform 0.5s ease;
+}
+
+.game-map-image:hover img {
+    transform: scale(1.02);
+}
+
+.game-world-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.game-world-card {
+    overflow: hidden;
+    border: 1px solid var(--game-border);
+    border-radius: 17px;
+    background: linear-gradient(155deg, #101f38, #091426);
+    transition: 0.35s ease;
+}
+
+.game-world-card:hover {
+    transform: translateY(-9px);
+    border-color: rgba(85, 214, 255, 0.45);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.28);
+}
+
+.game-world-image {
+    position: relative;
+    height: 235px;
+    overflow: hidden;
+    background: #102441;
+}
+
+.game-world-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.game-world-card:hover .game-world-image img {
+    transform: scale(1.07);
+}
+
+.game-world-number,
+.game-world-status {
+    position: absolute;
+    z-index: 2;
+    top: 15px;
+    padding: 8px 11px;
+    border-radius: 6px;
+    background: rgba(5, 12, 27, 0.85);
+    backdrop-filter: blur(10px);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.game-world-number {
+    left: 14px;
+    color: var(--game-cyan);
+}
+
+.game-world-status {
+    right: 14px;
+    color: #62e6b0;
+    border: 1px solid rgba(98, 230, 176, 0.25);
+}
+
+.game-world-content {
+    padding: 24px;
+}
+
+.game-world-category {
+    color: var(--game-cyan);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.game-world-content h3 {
+    margin-top: 12px;
+    color: white;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.game-world-content p {
+    min-height: 65px;
+    margin-top: 12px;
+    color: var(--game-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.game-world-reward {
+    margin: 20px 0;
+    padding: 12px;
+    border: 1px solid var(--game-border);
+    border-radius: 8px;
+    background: rgba(40, 123, 255, 0.07);
+    color: var(--game-cyan);
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.game-world-button {
+    min-height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(85, 214, 255, 0.25);
+    border-radius: 8px;
+    background: rgba(40, 123, 255, 0.1);
+    color: white;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+
+.game-world-button:hover {
+    background: var(--game-blue);
+    border-color: var(--game-blue);
+    box-shadow: 0 0 22px rgba(40, 123, 255, 0.3);
+}
+
+
+/* =========================================================
+   08. DESAFÍOS FINANCIEROS
+   ========================================================= */
+
+.game-challenge-section {
+    padding-top: 120px !important;
+}
+
+.game-challenge-layout {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    align-items: center;
+    gap: 35px;
+}
+
+.game-challenge-heading {
+    margin-bottom: 0;
+}
+
+.game-challenge-image {
+    width: 100%;
+    max-height: 320px;
+    margin-top: 30px;
+    object-fit: contain;
+    filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.3));
+}
+
+.game-challenge-sidebar {
+    padding: 30px;
+    border: 1px solid var(--game-border);
+    border-radius: 17px;
+    background: linear-gradient(145deg, #102341, #091426);
+    box-shadow: var(--game-glow);
+}
+
+.game-challenge-sidebar h3 {
+    margin-top: 20px;
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 19px;
+}
+
+.game-challenge-sidebar p {
+    margin-top: 12px;
+    color: var(--game-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.game-progress-heading {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    color: #9cb2d3;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.game-progress-heading strong {
+    color: var(--game-cyan);
+}
+
+.game-progress-track {
+    height: 9px;
+    margin-top: 12px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #1b2d48;
+}
+
+.game-progress-track div {
+    width: 0;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #1766e9, #55d6ff);
+    box-shadow: 0 0 15px rgba(85, 214, 255, 0.4);
+    transition: width 0.4s ease;
+}
+
+.game-sidebar-rewards {
+    margin-top: 22px;
+    padding: 14px;
+    border-radius: 9px;
+    background: rgba(40, 123, 255, 0.1);
+    color: var(--game-cyan);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+
+/* PANEL DE PREGUNTAS */
+
+.game-question-panel {
+    grid-column: 1 / -1;
+    overflow: hidden;
+    border: 1px solid rgba(85, 214, 255, 0.2);
+    border-radius: 18px;
+    background: linear-gradient(145deg, #101f38, #091426);
+    box-shadow: var(--game-glow);
+}
+
+.game-question-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 19px 25px;
+    border-bottom: 1px solid var(--game-border);
+    background: rgba(255, 255, 255, 0.025);
+    color: var(--game-cyan);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.game-question-header span:last-child {
+    color: #a3b5d0;
+}
+
+.game-question-body {
+    padding: 35px;
+}
+
+.game-question-body h3 {
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(19px, 3vw, 27px);
+}
+
+.game-question-body > p {
+    margin-top: 10px;
+    color: var(--game-muted);
+    font-size: 13px;
+}
+
+.game-answer-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+    margin-top: 28px;
+}
+
+.game-answer-option {
+    min-height: 65px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 13px 17px;
+    border: 1px solid var(--game-border);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.025);
+    color: #dce8fa;
+    text-align: left;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.game-answer-option:hover:not(:disabled) {
+    border-color: var(--game-cyan);
+    background: rgba(40, 123, 255, 0.12);
+    transform: translateY(-2px);
+}
+
+.game-answer-option:disabled {
+    cursor: default;
+    opacity: 0.8;
+}
+
+.game-answer-option.correct {
+    border-color: #42dca0;
+    background: rgba(66, 220, 160, 0.12);
+    color: #9affd3;
+}
+
+.game-answer-letter {
+    width: 31px;
+    height: 31px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    background: rgba(40, 123, 255, 0.17);
+    color: var(--game-cyan);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    font-weight: 900;
+}
+
+.game-answer-feedback {
+    min-height: 25px;
+    margin-top: 20px !important;
+    color: #ffbd78 !important;
+    font-size: 12px !important;
+    font-weight: 700;
+}
+
+.game-answer-feedback.is-correct {
+    color: #63e6ae !important;
+}
+
+.game-question-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+    padding-top: 22px;
+    border-top: 1px solid var(--game-border);
+}
+
+.game-question-reward {
+    color: var(--game-cyan);
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.game-next-button {
+    min-height: 46px;
+    padding: 0 20px;
+    border: 1px solid rgba(85, 214, 255, 0.4);
+    border-radius: 8px;
+    background: linear-gradient(110deg, #1766e9, #299cff);
+    color: white;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 0.7px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.game-next-button:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(40, 123, 255, 0.3);
+}
+
+.game-next-button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   09. RECOMPENSAS
+   ========================================================= */
+
+.game-rewards-section {
+    padding-top: 110px !important;
+}
+
+.game-rewards-layout > .game-section-heading {
+    max-width: 750px;
+}
+
+.game-rewards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.game-reward-card {
+    overflow: hidden;
+    padding: 16px;
+    border: 1px solid var(--game-border);
+    border-radius: 16px;
+    background: var(--game-card);
+    transition: 0.35s ease;
+}
+
+.game-reward-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(85, 214, 255, 0.4);
+    box-shadow: var(--game-glow);
+}
+
+.game-reward-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    padding: 15px;
+    border-radius: 11px;
+    background:
+        radial-gradient(
+            circle,
+            rgba(40, 123, 255, 0.17),
+            transparent 70%
+        ),
+        #0a172b;
+}
+
+.game-reward-card > span {
+    display: block;
+    margin-top: 22px;
+    color: var(--game-cyan);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.game-reward-card h3 {
+    margin-top: 10px;
+    color: white;
+    font-size: 17px;
+}
+
+.game-reward-card p {
+    margin-top: 9px;
+    color: var(--game-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   10. PANTALLA DE VICTORIA
+   ========================================================= */
+
+.game-victory-section {
+    padding-top: 80px !important;
+}
+
+.game-victory-panel {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    padding: 45px;
+    overflow: hidden;
+    border: 1px solid rgba(85, 214, 255, 0.3);
+    border-radius: 24px;
+    background:
+        radial-gradient(
+            circle at 20% 50%,
+            rgba(40, 123, 255, 0.17),
+            transparent 55%
+        ),
+        linear-gradient(145deg, #10223d, #081426);
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.25);
+}
+
+.game-victory-image {
+    width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+    filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.3));
+}
+
+.game-victory-label {
+    color: #65e6b0;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.game-victory-content h2 {
+    margin-top: 17px;
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(35px, 5vw, 60px);
+    font-weight: 900;
+}
+
+.game-victory-content h3 {
+    margin-top: 5px;
+    color: var(--game-cyan);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 16px;
+}
+
+.game-victory-content p {
+    margin-top: 17px;
+    color: var(--game-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.game-victory-rewards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.game-victory-rewards strong {
+    padding: 12px;
+    border: 1px solid var(--game-border);
+    border-radius: 8px;
+    background: rgba(40, 123, 255, 0.1);
+    color: var(--game-cyan);
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   11. TIENDA SAVE QUEST
+   ========================================================= */
+
+.game-shop-section {
+    padding-top: 110px !important;
+}
+
+.game-shop-image {
+    position: relative;
+    margin: 35px 0 45px;
+    padding: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(85, 214, 255, 0.2);
+    border-radius: 20px;
+    background: var(--game-card);
+    box-shadow: var(--game-glow);
+}
+
+.game-shop-image img {
+    width: 100%;
+    max-height: 480px;
+    object-fit: contain;
+    border-radius: 12px;
+    transition: transform 0.5s ease;
+}
+
+.game-shop-image:hover img {
+    transform: scale(1.025);
+}
+
+.game-shop-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.game-shop-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px;
+    overflow: hidden;
+    border: 1px solid var(--game-border);
+    border-radius: 16px;
+    background: linear-gradient(145deg, #101f38, #091426);
+    transition: 0.35s ease;
+}
+
+.game-shop-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(85, 214, 255, 0.45);
+    box-shadow: var(--game-glow);
+}
+
+.game-shop-card img {
+    width: 100%;
+    height: 190px;
+    margin-bottom: 20px;
+    object-fit: contain;
+    padding: 12px;
+    border-radius: 11px;
+    background: rgba(40, 123, 255, 0.07);
+}
+
+.game-shop-card > span {
+    color: var(--game-cyan);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.game-shop-card h3 {
+    margin-top: 10px;
+    color: white;
+    font-size: 17px;
+}
+
+.game-shop-card p {
+    min-height: 48px;
+    margin-top: 9px;
+    color: var(--game-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.game-shop-card > strong {
+    margin-top: 17px;
+    color: #ffd36d;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 17px;
+}
+
+.game-shop-card button {
+    width: 100%;
+    min-height: 45px;
+    margin-top: 17px;
+    border: 1px solid rgba(85, 214, 255, 0.3);
+    border-radius: 8px;
+    background: linear-gradient(110deg, #1766e9, #299cff);
+    color: white;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.game-shop-card button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(40, 123, 255, 0.3);
+}
+
+
+/* =========================================================
+   12. SECCIÓN FINAL
+   ========================================================= */
+
+.game-final-section {
+    padding: 80px 0 120px !important;
+}
+
+.game-final-panel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 45px;
+    border: 1px solid rgba(85, 214, 255, 0.25);
+    border-radius: 20px;
+    background:
+        radial-gradient(
+            ellipse at 80% 50%,
+            rgba(40, 123, 255, 0.2),
+            transparent 60%
+        ),
+        linear-gradient(135deg, #10223e, #081426);
+}
+
+.game-final-panel h2 {
+    margin-top: 15px;
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(25px, 4vw, 39px);
+    line-height: 1.3;
+}
+
+.game-final-panel p {
+    margin-top: 12px;
+    color: var(--game-muted);
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   13. ANIMACIONES
+   ========================================================= */
+
+@keyframes gameCharacterFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-13px);
+    }
+}
+
+
+/* =========================================================
+   14. TABLETS
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+    .game-hero-layout {
+        grid-template-columns: 1fr 0.85fr;
+        gap: 25px;
+    }
+
+    .game-hero-title {
+        font-size: clamp(35px, 5vw, 52px);
+    }
+
+    .game-world-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .game-player-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .game-challenge-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .game-shop-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .game-shop-card:last-child {
+        grid-column: 1 / -1;
+        max-width: 500px;
+        width: 100%;
+        justify-self: center;
+    }
+
+}
+
+
+/* =========================================================
+   15. MÓVILES
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    .game-page section {
+        padding: 75px 0 !important;
+    }
+
+    .game-page .section-container {
+        width: min(92%, 550px);
+    }
+
+    .game-hero-section {
+        min-height: auto;
+        padding-top: 65px !important;
+        padding-bottom: 65px !important;
+    }
+
+    .game-hero-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .game-hero-title {
+        font-size: clamp(35px, 10vw, 49px);
+        letter-spacing: -1.5px;
+    }
+
+    .game-hero-content > p {
+        font-size: 13px;
+    }
+
+    .game-hero-buttons {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .game-hero-buttons a {
+        width: 100%;
+    }
+
+    .game-hero-stats {
+        justify-content: space-between;
+        gap: 12px;
+        margin-top: 35px;
+    }
+
+    .game-hero-stats strong {
+        font-size: 19px;
+    }
+
+    .game-hero-stats span {
+        font-size: 8px;
+    }
+
+    .game-hero-visual {
+        min-height: 370px;
+        margin-top: 10px;
+    }
+
+    .game-hero-visual::before {
+        width: 290px;
+        height: 290px;
+    }
+
+    .game-hero-character {
+        width: 90%;
+        max-height: 370px;
+    }
+
+    .game-app-icon {
+        top: 0;
+        left: 0;
+        width: 65px;
+        height: 65px;
+        border-radius: 14px;
+    }
+
+    .game-floating-top {
+        top: 25px;
+        right: 0;
+    }
+
+    .game-floating-bottom {
+        bottom: 15px;
+        left: 0;
+    }
+
+    .game-floating-card {
+        padding: 11px;
+    }
+
+    .game-floating-card b {
+        font-size: 8px;
+    }
+
+    .game-floating-card span {
+        font-size: 9px;
+    }
+
+    .game-section-heading {
+        margin-bottom: 30px;
+    }
+
+    .game-section-heading h2 {
+        font-size: 29px;
+    }
+
+    .game-section-heading p {
+        font-size: 12px;
+    }
+
+    .game-loading-visual,
+    .game-map-image,
+    .game-shop-image {
+        padding: 7px;
+        border-radius: 14px;
+    }
+
+    .game-loading-visual img {
+        max-height: 330px;
+    }
+
+    .game-player-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .game-player-card {
+        min-height: 145px;
+        padding: 17px;
+    }
+
+    .game-player-card strong {
+        font-size: 20px;
+    }
+
+    .game-player-card > span:nth-child(2) {
+        font-size: 8px;
+    }
+
+    .game-world-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .game-world-image {
+        height: 220px;
+    }
+
+    .game-world-content p {
+        min-height: auto;
+    }
+
+    .game-challenge-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .game-challenge-image {
+        max-height: 260px;
+    }
+
+    .game-challenge-sidebar {
+        padding: 22px;
+    }
+
+    .game-question-panel {
+        grid-column: auto;
+    }
+
+    .game-question-body {
+        padding: 22px 17px;
+    }
+
+    .game-question-header {
+        padding: 16px;
+        font-size: 8px;
+    }
+
+    .game-answer-list {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .game-answer-option {
+        min-height: 58px;
+        font-size: 11px;
+    }
+
+    .game-question-footer {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .game-next-button {
+        width: 100%;
+    }
+
+    .game-rewards-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .game-reward-card img {
+        height: 230px;
+    }
+
+    .game-victory-panel {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 25px 20px;
+    }
+
+    .game-victory-image {
+        max-height: 270px;
+    }
+
+    .game-victory-content {
+        text-align: center;
+    }
+
+    .game-victory-rewards {
+        justify-content: center;
+    }
+
+    .game-shop-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .game-shop-card:last-child {
+        grid-column: auto;
+        max-width: none;
+    }
+
+    .game-shop-card img {
+        height: 210px;
+    }
+
+    .game-final-panel {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 28px 22px;
+    }
+
+    .game-final-panel .primary-button {
+        width: 100%;
+    }
+
+}
+
+
+/* =========================================================
+   16. MÓVILES PEQUEÑOS
+   ========================================================= */
+
+@media (max-width: 400px) {
+
+    .game-player-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .game-player-card {
+        min-height: 125px;
+    }
+
+    .game-hero-title {
+        font-size: 33px;
+    }
+
+    .game-hero-stats {
+        gap: 8px;
+    }
+
+    .game-hero-stats strong {
+        font-size: 17px;
+    }
+
+    .game-floating-card {
+        max-width: 155px;
+    }
+
+}

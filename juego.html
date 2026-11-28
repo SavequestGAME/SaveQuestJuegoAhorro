@@ -1,0 +1,1071 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050914">
+    <title>SAVE QUEST | El Juego</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="stylejuego.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="ambient-background" aria-hidden="true">
+        <div class="ambient-light ambient-light-blue"></div>
+        <div class="ambient-light ambient-light-cyan"></div>
+        <div class="ambient-grid"></div>
+    </div>
+
+    <!-- NAVBAR ORIGINAL -->
+    <header class="site-header">
+        <div class="header-inner">
+
+            <a href="Save_quest.html" class="brand" aria-label="SAVE QUEST inicio">
+                <div class="brand-symbol">
+                    <span class="brand-symbol-letter">S</span>
+                    <span class="brand-symbol-orbit"></span>
+                </div>
+
+                <div class="brand-name">
+                    <span>SAVE</span>
+                    <span>QUEST</span>
+                </div>
+            </a>
+
+            <nav class="main-navigation" aria-label="Navegación principal">
+                <a href="Save_quest.html" class="navigation-link">
+                    Inicio
+                </a>
+
+                <a href="juego.html" class="navigation-link active">
+                    El Juego
+                </a>
+
+                <a href="universo.html" class="navigation-link">
+                    Universo
+                </a>
+
+                <a href="misiones.html" class="navigation-link">
+                    Misiones
+                </a>
+
+                <a href="aprendizaje.html" class="navigation-link">
+                    Aprende
+                </a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#partida" class="header-play-button">
+                    <span>Entrar al Juego</span>
+                    <span class="button-arrow">↗</span>
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+
+    <main class="game-page">
+
+        <!-- PRESENTACIÓN DEL JUEGO -->
+        <section class="game-hero-section" id="universo">
+
+            <div class="game-hero-background"></div>
+            <div class="game-hero-glow"></div>
+            <div class="game-hero-grid"></div>
+
+            <div class="section-container game-hero-layout">
+
+                <div class="game-hero-content">
+
+                    <span class="game-eyebrow">
+                        ✦ WELCOME TO THE GAME
+                    </span>
+
+                    <h1 class="game-hero-title">
+                        TU PRÓXIMA
+                        <br>
+                        <span class="game-title-accent">AVENTURA</span>
+                        <br>
+                        COMIENZA AQUÍ.
+                    </h1>
+
+                    <p>
+                        Explora nuevos mundos, supera desafíos financieros,
+                        consigue monedas y demuestra que tienes lo necesario
+                        para construir tu futuro.
+                    </p>
+
+                    <div class="game-hero-buttons">
+                        <a class="primary-button" href="#partida">
+                            ▶ JUGAR AHORA ↗
+                        </a>
+
+                        <a class="secondary-button" href="#misiones">
+                            EXPLORAR MISIONES ↓
+                        </a>
+                    </div>
+
+                    <div class="game-hero-stats">
+                        <div>
+                            <strong>03</strong>
+                            <span>MUNDOS</span>
+                        </div>
+
+                        <div>
+                            <strong>05</strong>
+                            <span>DESAFÍOS</span>
+                        </div>
+
+                        <div>
+                            <strong>∞</strong>
+                            <span>POSIBILIDADES</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="game-hero-visual">
+
+                    <!-- IMAGEN DEL ICONO DE LA APLICACIÓN -->
+                    <img
+                        class="game-app-icon"
+                        src="img/Aventura de Ahorro Mágica.png"
+                        alt="Icono de la aplicación SAVE QUEST">
+
+                    <!-- PERSONAJE PRINCIPAL -->
+                    <img
+                        class="game-hero-character"
+                        src="img/hero-character.png"
+                        alt="Personaje principal de SAVE QUEST">
+
+                    <div class="game-floating-card game-floating-top">
+                        <b>✦ NUEVA MISIÓN</b>
+                        <span>◈ El camino del ahorro</span>
+                    </div>
+
+                    <div class="game-floating-card game-floating-bottom">
+                        <b>✧ TU OBJETIVO</b>
+                        <span>Construye tu futuro</span>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- PANTALLA DE INICIO DE CARGA -->
+        <section class="game-loading-section">
+
+            <div class="section-container">
+
+                <div class="game-section-heading">
+                    <span class="game-eyebrow">✦ GAME START SYSTEM</span>
+
+                    <h2>
+                        PREPARA TU
+                        <br>
+                        <span>AVENTURA.</span>
+                    </h2>
+
+                    <p>
+                        Así comienza tu experiencia dentro del universo
+                        SAVE QUEST.
+                    </p>
+                </div>
+
+                <div class="game-loading-visual">
+                    <img
+                        src="img/Menú principal de Save Quest.png"
+                        alt="Pantalla de inicio de carga de SAVE QUEST">
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ESTADÍSTICAS DEL JUGADOR -->
+        <section class="game-player-section">
+
+            <div class="section-container game-player-grid">
+
+                <div class="game-section-heading">
+                    <span class="game-eyebrow">✦ PLAYER STATUS</span>
+
+                    <h2>
+                        Tu aventura.
+                        <br>
+                        Tu progreso.
+                    </h2>
+
+                    <p>
+                        Consulta tus estadísticas y prepárate para superar
+                        los siguientes desafíos.
+                    </p>
+                </div>
+
+                <div class="game-player-card">
+                    <span class="game-player-card-icon">🪙</span>
+                    <span>MONEDAS DISPONIBLES</span>
+                    <strong id="playerCoins">250</strong>
+                </div>
+
+                <div class="game-player-card">
+                    <span class="game-player-card-icon">⭐</span>
+                    <span>EXPERIENCIA</span>
+                    <strong id="playerXP">0 XP</strong>
+                </div>
+
+                <div class="game-player-card">
+                    <span class="game-player-card-icon">👑</span>
+                    <span>NIVEL ACTUAL</span>
+                    <strong>LEVEL 01</strong>
+                </div>
+
+                <div class="game-player-card">
+                    <span class="game-player-card-icon">🏆</span>
+                    <span>DESAFÍOS COMPLETADOS</span>
+                    <strong id="playerScore">0 / 5</strong>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- MAPA DE MISIONES -->
+        <section class="game-map-section" id="misiones">
+
+            <div class="section-container">
+
+                <div class="game-section-heading">
+                    <span class="game-eyebrow">✦ EXPLORE THE WORLD</span>
+
+                    <h2>
+                        MAPA DE
+                        <br>
+                        <span>MISIONES.</span>
+                    </h2>
+
+                    <p>
+                        Descubre nuevos territorios, explora diferentes
+                        mundos y completa tus objetivos.
+                    </p>
+                </div>
+
+                <!-- IMAGEN GENERAL DEL MAPA -->
+                <div class="game-map-image">
+                    <img
+                        src="img/Mapa de Misiones Save Quest.png"
+                        alt="Mapa general de misiones de SAVE QUEST">
+                </div>
+
+                <!-- MUNDOS DEL JUEGO -->
+                <div class="game-world-layout">
+
+                    <div class="game-world-grid">
+
+                        <article class="game-world-card">
+
+                            <div class="game-world-image">
+                                <img
+                                    src="img/mission-world.png"
+                                    alt="Mundo del ahorro">
+
+                                <span class="game-world-number">
+                                    WORLD 01
+                                </span>
+
+                                <span class="game-world-status">
+                                    DISPONIBLE
+                                </span>
+                            </div>
+
+                            <div class="game-world-content">
+
+                                <span class="game-world-category">
+                                    SAVING ADVENTURE
+                                </span>
+
+                                <h3>El camino del ahorro</h3>
+
+                                <p>
+                                    Descubre cómo ahorrar, administrar tus
+                                    recursos y construir buenos hábitos.
+                                </p>
+
+                                <div class="game-world-reward">
+                                    ✦ 100 XP　 ◉ 50 COINS
+                                </div>
+
+                                <a class="game-world-button" href="#partida">
+                                    INICIAR MISIÓN ↗
+                                </a>
+
+                            </div>
+                        </article>
+
+
+                        <article class="game-world-card">
+
+                            <div class="game-world-image">
+                                <img
+                                    src="img/Mapa de Decisiones Inteligentes.png"
+                                    alt="Mundo de decisiones inteligentes">
+
+                                <span class="game-world-number">
+                                    WORLD 02
+                                </span>
+
+                                <span class="game-world-status">
+                                    DISPONIBLE
+                                </span>
+                            </div>
+
+                            <div class="game-world-content">
+
+                                <span class="game-world-category">
+                                    SMART DECISIONS
+                                </span>
+
+                                <h3>Controla tus gastos</h3>
+
+                                <p>
+                                    Aprende a diferenciar entre necesidades
+                                    y deseos.
+                                </p>
+
+                                <div class="game-world-reward">
+                                    ✦ 150 XP　 ◉ 75 COINS
+                                </div>
+
+                                <a class="game-world-button" href="#partida">
+                                    EXPLORAR MISIÓN ↗
+                                </a>
+
+                            </div>
+                        </article>
+
+
+                        <article class="game-world-card">
+
+                            <div class="game-world-image">
+                                <img
+                                    src="img/El Tesoro del Futuro.png"
+                                    alt="Mundo del tesoro del futuro">
+
+                                <span class="game-world-number">
+                                    WORLD 03
+                                </span>
+
+                                <span class="game-world-status">
+                                    DISPONIBLE
+                                </span>
+                            </div>
+
+                            <div class="game-world-content">
+
+                                <span class="game-world-category">
+                                    FUTURE BUILDER
+                                </span>
+
+                                <h3>Construye tu futuro</h3>
+
+                                <p>
+                                    Establece metas, planifica tus ahorros
+                                    y alcanza tus objetivos.
+                                </p>
+
+                                <div class="game-world-reward">
+                                    ✦ 200 XP　 ◉ 100 COINS
+                                </div>
+
+                                <a class="game-world-button" href="#partida">
+                                    EXPLORAR MISIÓN ↗
+                                </a>
+
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- DESAFÍOS FINANCIEROS -->
+        <section class="game-challenge-section" id="partida">
+
+            <div class="section-container game-challenge-layout">
+
+                <div class="game-section-heading game-challenge-heading">
+
+                    <span class="game-eyebrow">
+                        ✦ FINANCIAL CHALLENGE SYSTEM
+                    </span>
+
+                    <h2>
+                        Demuestra lo que sabes.
+                        <br>
+                        Gana tu recompensa.
+                    </h2>
+
+                    <p>
+                        Responde las preguntas y demuestra tus conocimientos
+                        sobre educación financiera.
+                    </p>
+
+                    <!-- IMAGEN DE DESAFÍOS FINANCIEROS -->
+                    <img
+                        class="game-challenge-image"
+                        src="img/Juego educativo_ Aprende a ahorrar.png"
+                        alt="Ilustración de los desafíos financieros">
+
+                </div>
+
+
+                <aside class="game-challenge-sidebar">
+
+                    <span class="game-world-status">
+                        MISIÓN ACTIVA
+                    </span>
+
+                    <h3>El camino del ahorro</h3>
+
+                    <p>
+                        Supera cinco preguntas para completar tu primera misión.
+                    </p>
+
+                    <div class="game-progress-heading">
+                        <span>MISSION PROGRESS</span>
+                        <strong id="missionPercentage">0%</strong>
+                    </div>
+
+                    <div class="game-progress-track">
+                        <div id="missionProgressBar"></div>
+                    </div>
+
+                    <div class="game-sidebar-rewards">
+                        🪙 50 monedas　 ⭐ 100 XP
+                    </div>
+
+                </aside>
+
+
+                <!-- PANEL INTERACTIVO DE PREGUNTAS -->
+                <div class="game-question-panel">
+
+                    <div class="game-question-header">
+                        <span>KNOWLEDGE TEST</span>
+                        <span id="questionCounter">PREGUNTA 1 / 5</span>
+                    </div>
+
+                    <div class="game-question-body">
+
+                        <h3 id="questionTitle">
+                            ¿Qué significa ahorrar?
+                        </h3>
+
+                        <p id="questionDescription">
+                            Selecciona la respuesta correcta para continuar
+                            tu aventura.
+                        </p>
+
+                        <div
+                            class="game-answer-list"
+                            id="answerList">
+                        </div>
+
+                        <p
+                            class="game-answer-feedback"
+                            id="answerFeedback"
+                            aria-live="polite">
+                        </p>
+
+                        <div class="game-question-footer">
+
+                            <span class="game-question-reward">
+                                ✦ +20 XP　 ◉ +10 COINS
+                            </span>
+
+                            <button
+                                class="game-next-button"
+                                id="nextQuestionButton"
+                                type="button"
+                                disabled>
+                                SIGUIENTE PREGUNTA →
+                            </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- VICTORIA Y RECOMPENSAS -->
+        <section class="game-rewards-section" id="recompensas">
+
+            <div class="section-container game-rewards-layout">
+
+                <div class="game-section-heading">
+
+                    <span class="game-eyebrow">
+                        ✦ REWARD SYSTEM
+                    </span>
+
+                    <h2>
+                        Tu esfuerzo merece.
+                        <br>
+                        Grandes recompensas.
+                    </h2>
+
+                    <p>
+                        Cada misión completada te acerca a nuevas
+                        recompensas dentro del universo SAVE QUEST.
+                    </p>
+
+                </div>
+
+                <div class="game-rewards-grid">
+
+                    <article class="game-reward-card">
+                        <img
+                            src="img/Recompensa de Monedas Doradas.png"
+                            alt="Monedas virtuales">
+
+                        <span>REWARD / 01</span>
+
+                        <h3>Monedas virtuales</h3>
+
+                        <p>
+                            Consigue monedas para desbloquear objetos.
+                        </p>
+                    </article>
+
+                    <article class="game-reward-card">
+                        <img
+                            src="img/Insignia XP Dorada Celestial.png"
+                            alt="Estrella de experiencia">
+
+                        <span>REWARD / 02</span>
+
+                        <h3>Experiencia XP</h3>
+
+                        <p>
+                            Acumula experiencia en cada nivel.
+                        </p>
+                    </article>
+
+                    <article class="game-reward-card">
+                        <img
+                            src="img/Trofeo dorado de logros y celebración.png"
+                            alt="Trofeo de logros">
+
+                        <span>REWARD / 03</span>
+
+                        <h3>Logros especiales</h3>
+
+                        <p>
+                            Desbloquea reconocimientos.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PANTALLA DE VICTORIA -->
+        <section
+            class="game-victory-section"
+            id="victoryScreen"
+            hidden>
+
+            <div class="section-container game-victory-panel">
+
+                <img
+                    class="game-victory-image"
+                    src="img/Victoria y tesoros mágicos.png"
+                    alt="Pantalla de victoria y cofre de recompensas">
+
+                <div class="game-victory-content">
+
+                    <span class="game-victory-label">
+                        ✦ MISSION COMPLETED ✦
+                    </span>
+
+                    <h2>¡VICTORIA!</h2>
+
+                    <h3>LO HAS CONSEGUIDO.</h3>
+
+                    <p>
+                        Has completado tu primera misión.
+                        ¡Tu aventura continúa!
+                    </p>
+
+                    <div class="game-victory-rewards">
+                        <strong>🪙 +50 MONEDAS</strong>
+                        <strong>⭐ +100 EXPERIENCIA</strong>
+                    </div>
+
+                    <a class="primary-button" href="#universo">
+                        VOLVER AL INICIO ↗
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- TIENDA SAVE QUEST -->
+        <section class="game-shop-section" id="tienda">
+
+            <div class="section-container">
+
+                <div class="game-section-heading">
+
+                    <span class="game-eyebrow">
+                        ✦ SAVE QUEST STORE
+                    </span>
+
+                    <h2>
+                        TIENDA
+                        <br>
+                        <span>SAVE QUEST.</span>
+                    </h2>
+
+                    <p>
+                        Explora la tienda, utiliza tus monedas y consigue
+                        objetos especiales para tu aventura.
+                    </p>
+
+                </div>
+
+                <!-- IMAGEN PRINCIPAL DE LA TIENDA -->
+                <div class="game-shop-image">
+                    <img
+                        src="img/Tienda de SAVE QUEST_ Aventura y Tesoros.png"
+                        alt="Tienda oficial del juego SAVE QUEST">
+                </div>
+
+                <!-- OBJETOS DE LA TIENDA -->
+                <div class="game-shop-grid">
+
+                    <article class="game-shop-card">
+
+                        <img
+                            src="img/Mochila de explorador aventurero.png"
+                            alt="Mochila exploradora">
+
+                        <span>ITEM / 01</span>
+
+                        <h3>Mochila exploradora</h3>
+
+                        <p>
+                            Un accesorio especial para tu personaje.
+                        </p>
+
+                        <strong>150 🪙</strong>
+
+                        <button
+                            type="button"
+                            onclick="buyItem('Mochila exploradora', 150)">
+                            COMPRAR
+                        </button>
+
+                    </article>
+
+
+                    <article class="game-shop-card">
+
+                        <img
+                            src="img/Emblema de escudo mágico dorado.png"
+                            alt="Escudo protector">
+
+                        <span>ITEM / 02</span>
+
+                        <h3>Escudo protector</h3>
+
+                        <p>
+                            Un objeto especial para tu colección.
+                        </p>
+
+                        <strong>200 🪙</strong>
+
+                        <button
+                            type="button"
+                            onclick="buyItem('Escudo protector', 200)">
+                            COMPRAR
+                        </button>
+
+                    </article>
+
+
+                    <article class="game-shop-card">
+
+                        <img
+                            src="img/Cristal de energía mágica azul.png"
+                            alt="Cristal de energía">
+
+                        <span>ITEM / 03</span>
+
+                        <h3>Cristal de energía</h3>
+
+                        <p>
+                            Una recompensa para los exploradores.
+                        </p>
+
+                        <strong>300 🪙</strong>
+
+                        <button
+                            type="button"
+                            onclick="buyItem('Cristal de energía', 300)">
+                            COMPRAR
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CIERRE -->
+        <section class="game-final-section">
+
+            <div class="section-container game-final-panel">
+
+                <div>
+                    <span class="game-eyebrow">
+                        ✦ YOUR NEXT LEVEL
+                    </span>
+
+                    <h2>
+                        El siguiente nivel
+                        <br>
+                        está en tus manos.
+                    </h2>
+
+                    <p>
+                        Aprende, ahorra y toma decisiones inteligentes.
+                    </p>
+                </div>
+
+                <a class="primary-button" href="aprendizaje.html">
+                    SEGUIR APRENDIENDO ↗
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER ORIGINAL -->
+    <footer class="site-footer">
+
+        <div class="section-container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand-column">
+
+                    <a href="Save_quest.html" class="brand footer-brand">
+
+                        <div class="brand-symbol">
+                            <span class="brand-symbol-letter">S</span>
+                            <span class="brand-symbol-orbit"></span>
+                        </div>
+
+                        <div class="brand-name">
+                            <span>SAVE</span>
+                            <span>QUEST</span>
+                        </div>
+
+                    </a>
+
+                    <p class="footer-description">
+                        Una nueva forma de aprender sobre dinero.
+                        Una nueva aventura para construir un futuro.
+                    </p>
+
+                    <span class="footer-system-label">
+                        FINANCIAL GAME PROJECT / 2026
+                    </span>
+
+                </div>
+
+
+                <div class="footer-navigation-column">
+
+                    <h3>EXPLORAR</h3>
+
+                    <a href="Save_quest.html">Inicio</a>
+                    <a href="juego.html">El Juego</a>
+                    <a href="universo.html">Universo</a>
+                    <a href="misiones.html">Misiones</a>
+
+                </div>
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p class="copyright">
+                    © 2026 SAVE QUEST. TODOS LOS DERECHOS RESERVADOS
+                </p>
+
+                <div class="footer-system-status">
+                    <span class="footer-status-dot"></span>
+                    <span>SAVE QUEST SYSTEM</span>
+                </div>
+
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- SISTEMA INTERACTIVO DEL JUEGO -->
+    <script>
+
+        const questions = [
+
+            {
+                q: '¿Qué significa ahorrar?',
+                d: 'Elige la opción que explica mejor el ahorro.',
+                a: [
+                    'Gastar todo el dinero que recibimos.',
+                    'Guardar una parte del dinero para el futuro.',
+                    'Comprar cosas sin planificar.',
+                    'Pedir dinero prestado constantemente.'
+                ],
+                correct: 1
+            },
+
+            {
+                q: '¿Qué es un presupuesto?',
+                d: 'Piensa en cómo organizamos nuestro dinero.',
+                a: [
+                    'Una lista para organizar ingresos y gastos.',
+                    'Una tarjeta para comprar sin límite.',
+                    'Dinero que debemos a otras personas.',
+                    'Una tienda de productos.'
+                ],
+                correct: 0
+            },
+
+            {
+                q: '¿Cuál de estas opciones es una necesidad?',
+                d: 'Identifica algo importante para la vida diaria.',
+                a: [
+                    'Un videojuego nuevo.',
+                    'Un accesorio de moda.',
+                    'Alimentos para nuestra alimentación.',
+                    'Un juguete de colección.'
+                ],
+                correct: 2
+            },
+
+            {
+                q: '¿Qué debemos hacer antes de comprar?',
+                d: 'Elige una decisión financiera responsable.',
+                a: [
+                    'Comprar lo primero que vemos.',
+                    'Comparar opciones y revisar nuestro presupuesto.',
+                    'Gastar todos nuestros ahorros.',
+                    'Comprar porque otras personas lo hacen.'
+                ],
+                correct: 1
+            },
+
+            {
+                q: '¿Para qué sirve una meta de ahorro?',
+                d: 'Piensa en cómo una meta puede ayudarnos.',
+                a: [
+                    'Para gastar sin control.',
+                    'Para evitar organizar el dinero.',
+                    'Para tener un objetivo claro y planificar cómo alcanzarlo.',
+                    'Para comprar cosas que no necesitamos.'
+                ],
+                correct: 2
+            }
+
+        ];
+
+
+        let current = 0;
+        let selected = false;
+        let coins = 250;
+        let xp = 0;
+        let score = 0;
+
+        const $ = id => document.getElementById(id);
+
+
+        function renderQuestion() {
+
+            const item = questions[current];
+
+            selected = false;
+
+            $('questionTitle').textContent = item.q;
+            $('questionDescription').textContent = item.d;
+
+            $('questionCounter').textContent =
+                `PREGUNTA ${current + 1} / ${questions.length}`;
+
+            $('answerFeedback').textContent = '';
+            $('nextQuestionButton').disabled = true;
+
+            $('nextQuestionButton').textContent =
+                current === questions.length - 1
+                ? 'FINALIZAR MISIÓN →'
+                : 'SIGUIENTE PREGUNTA →';
+
+            $('answerList').innerHTML = '';
+
+            item.a.forEach((answer, index) => {
+
+                const button = document.createElement('button');
+
+                button.type = 'button';
+                button.className = 'game-answer-option';
+
+                button.innerHTML = `
+                    <span class="game-answer-letter">
+                        ${String.fromCharCode(65 + index)}
+                    </span>
+                    <span></span>
+                `;
+
+                button.querySelector('span:last-child').textContent = answer;
+
+                button.addEventListener('click', () => {
+                    chooseAnswer(index, button);
+                });
+
+                $('answerList').appendChild(button);
+
+            });
+
+        }
+
+
+        function chooseAnswer(index, button) {
+
+            if (selected) return;
+
+            selected = true;
+
+            const correct = index === questions[current].correct;
+
+            document.querySelectorAll('.game-answer-option').forEach(
+                (element, i) => {
+
+                    element.disabled = true;
+
+                    if (i === questions[current].correct) {
+                        element.classList.add('correct');
+                    }
+
+                }
+            );
+
+            if (correct) {
+
+                coins += 10;
+                xp += 20;
+                score++;
+
+                $('answerFeedback').textContent =
+                    '¡Correcto! Has ganado 10 monedas y 20 XP.';
+
+                $('answerFeedback').classList.add('is-correct');
+
+            } else {
+
+                $('answerFeedback').textContent =
+                    '¡Buen intento! Revisa la respuesta correcta y continúa aprendiendo.';
+
+                $('answerFeedback').classList.remove('is-correct');
+
+            }
+
+            $('playerCoins').textContent = coins;
+            $('playerXP').textContent = `${xp} XP`;
+            $('playerScore').textContent = `${current + 1} / 5`;
+
+            const progress = Math.round(
+                ((current + 1) / questions.length) * 100
+            );
+
+            $('missionPercentage').textContent = `${progress}%`;
+            $('missionProgressBar').style.width = `${progress}%`;
+
+            $('nextQuestionButton').disabled = false;
+
+        }
+
+
+        $('nextQuestionButton').addEventListener('click', () => {
+
+            if (!selected) return;
+
+            if (current < questions.length - 1) {
+
+                current++;
+                renderQuestion();
+
+            } else {
+
+                $('partida').hidden = true;
+                $('victoryScreen').hidden = false;
+
+                $('victoryScreen').scrollIntoView({
+                    behavior: 'smooth'
+                });
+
+            }
+
+        });
+
+
+        // SISTEMA DE COMPRAS
+        function buyItem(name, price) {
+
+            if (coins < price) {
+
+                alert('No tienes suficientes monedas.');
+
+                return;
+
+            }
+
+            coins -= price;
+
+            $('playerCoins').textContent = coins;
+
+            alert('¡Has comprado: ' + name + '!');
+
+        }
+
+
+        renderQuestion();
+
+    </script>
+
+</body>
+</html>

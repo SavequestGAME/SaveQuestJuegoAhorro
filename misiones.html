@@ -1,0 +1,641 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAVE QUEST - Misiones</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="misiones.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- FONDO -->
+    <div class="ambient-background">
+        <div class="ambient-light ambient-light-blue"></div>
+        <div class="ambient-light ambient-light-cyan"></div>
+        <div class="ambient-grid"></div>
+    </div>
+
+    <!-- NAV PRINCIPAL -->
+    <header class="site-header">
+        <div class="header-inner">
+
+            <a href="Save_quest.html" class="brand">
+                <div class="brand-symbol">
+                    <span class="brand-symbol-letter">S</span>
+                    <span class="brand-symbol-orbit"></span>
+                </div>
+
+                <div class="brand-name">
+                    <span>SAVE</span>
+                    <span>QUEST</span>
+                </div>
+            </a>
+
+            <nav class="main-navigation">
+                <a href="Save_quest.html" class="navigation-link">Inicio</a>
+                <a href="juego.html" class="navigation-link">El Juego</a>
+                <a href="universo.html" class="navigation-link">Universo</a>
+                <a href="misiones.html" class="navigation-link active">Misiones</a>
+                <a href="aprendizaje.html" class="navigation-link">Aprende</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="juego.html" class="header-play-button">
+                    Entrar al Juego
+                    <span class="button-arrow">↗</span>
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- PORTADA -->
+        <section class="hero-section" id="inicio">
+
+            <div class="hero-environment">
+                <div class="hero-glow hero-glow-primary"></div>
+                <div class="hero-glow hero-glow-secondary"></div>
+                <div class="hero-grid"></div>
+            </div>
+
+            <div class="hero-layout">
+
+                <div class="hero-content">
+
+                    <div class="hero-eyebrow">
+                        <span class="eyebrow-indicator"></span>
+                        CENTRO DE MISIONES
+                    </div>
+
+                    <h1 class="hero-title">
+                        SUPERA.
+                        <span>APRENDE.</span>
+                        <span class="hero-title-accent">CONQUISTA.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Prepárate para nuevos desafíos en SAVE QUEST. Completa misiones, toma decisiones inteligentes y demuestra tus conocimientos sobre educación financiera.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#lista-misiones" class="button-primary">
+                            EXPLORAR MISIONES
+                            <span class="button-arrow">↓</span>
+                        </a>
+
+                        <a href="universo.html" class="button-secondary">
+                            VER UNIVERSO
+                            <span class="button-arrow">↗</span>
+                        </a>
+
+                    </div>
+
+                    <div class="hero-metrics">
+
+                        <div class="hero-metric">
+                            <span class="metric-value">04</span>
+                            <span class="metric-label">Desafíos</span>
+                        </div>
+
+                        <div class="metric-separator"></div>
+
+                        <div class="hero-metric">
+                            <span class="metric-value">XP</span>
+                            <span class="metric-label">Experiencia</span>
+                        </div>
+
+                        <div class="metric-separator"></div>
+
+                        <div class="hero-metric">
+                            <span class="metric-value">∞</span>
+                            <span class="metric-label">Posibilidades</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- PANEL DE MISIONES -->
+                <div class="hero-showcase">
+
+                    <div class="showcase-frame">
+
+                        <div class="showcase-header">
+                            <div class="showcase-brand">
+                                <span class="showcase-brand-dot"></span>
+                                SQ / MISSION SYSTEM
+                            </div>
+
+                            <div class="showcase-live">
+                                <span class="live-dot"></span>
+                                SYSTEM ONLINE
+                            </div>
+                        </div>
+
+                        <div class="showcase-artwork">
+
+                            <div class="artwork-caption">
+                                <span class="artwork-caption-label">
+                                    TU SIGUIENTE DESAFÍO
+                                </span>
+
+                                <span class="artwork-caption-title">
+                                    DEMUESTRA TU POTENCIAL
+                                </span>
+                            </div>
+
+                            <div class="artwork-coordinate">
+                                SQ-MISSION / 001
+                            </div>
+
+                        </div>
+
+                        <div class="showcase-data">
+
+                            <div class="showcase-data-heading">
+                                MISSION OVERVIEW
+                            </div>
+
+                            <div class="showcase-data-grid">
+
+                                <div class="showcase-data-item">
+                                    <span class="data-item-icon data-icon-blue">◈</span>
+
+                                    <div class="data-item-content">
+                                        <span class="data-item-label">
+                                            MISIONES DISPONIBLES
+                                        </span>
+                                        <span class="data-item-value">04</span>
+                                    </div>
+                                </div>
+
+                                <div class="showcase-data-item">
+                                    <span class="data-item-icon data-icon-gold">✦</span>
+
+                                    <div class="data-item-content">
+                                        <span class="data-item-label">
+                                            RECOMPENSAS
+                                        </span>
+                                        <span class="data-item-value">XP</span>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="showcase-footer">
+                            <span>SAVE QUEST MISSIONS</span>
+                            <span>VER. 1.0</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-bottom-indicator">
+                DESLIZA PARA DESCUBRIR
+                <span class="indicator-line"></span>
+            </div>
+
+        </section>
+
+        <!-- INTRODUCCIÓN -->
+        <section class="identity-section">
+
+            <div class="section-container">
+
+                <div class="identity-layout">
+
+                    <div class="identity-heading">
+
+                        <div class="section-label">
+                            <span class="section-label-line"></span>
+                            SISTEMA DE DESAFÍOS
+                        </div>
+
+                        <h2 class="section-heading">
+                            Cada misión
+                            <span>te hace avanzar.</span>
+                        </h2>
+
+                    </div>
+
+                    <div class="identity-description">
+
+                        <p>
+                            Las misiones son actividades que ponen a prueba tus conocimientos. Cada desafío está relacionado con situaciones financieras de la vida cotidiana y te permite aprender mientras juegas.
+                        </p>
+
+                        <a href="#lista-misiones" class="text-link">
+                            Descubrir misiones
+                            <span class="text-link-arrow">↗</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- LISTA DE MISIONES -->
+        <section class="missions-section" id="lista-misiones">
+
+            <div class="section-container">
+
+                <div class="learning-header">
+
+                    <div class="section-label">
+                        <span class="section-label-line"></span>
+                        MISIONES PRINCIPALES
+                    </div>
+
+                    <h2 class="section-heading">
+                        ELIGE TU
+                        <span>PRÓXIMO DESAFÍO.</span>
+                    </h2>
+
+                    <p class="learning-description">
+                        Cuatro desafíos para desarrollar habilidades financieras y aprender a administrar mejor tus recursos.
+                    </p>
+
+                </div>
+
+                <div class="features-grid">
+
+                    <!-- MISIÓN 1 -->
+                    <article class="feature-card">
+
+                        <div class="feature-card-header">
+                            <span class="feature-index">MISSION / 01</span>
+                            <span class="feature-status">AHORRO</span>
+                        </div>
+
+                        <div class="feature-card-content">
+
+                            <span class="feature-category">NIVEL 01</span>
+
+                            <h3>El poder del ahorro</h3>
+
+                            <p>
+                                Aprende a reservar una parte de tu dinero, establece objetivos y descubre cómo los pequeños ahorros pueden convertirse en grandes logros.
+                            </p>
+
+                            <a href="#consejos" class="feature-card-link">
+                                Conocer el desafío
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- MISIÓN 2 -->
+                    <article class="feature-card">
+
+                        <div class="feature-card-header">
+                            <span class="feature-index">MISSION / 02</span>
+                            <span class="feature-status">PRESUPUESTO</span>
+                        </div>
+
+                        <div class="feature-card-content">
+
+                            <span class="feature-category">NIVEL 02</span>
+
+                            <h3>Control de gastos</h3>
+
+                            <p>
+                                Organiza tus ingresos, identifica tus gastos y aprende a distribuir tu dinero de una manera equilibrada.
+                            </p>
+
+                            <a href="#consejos" class="feature-card-link">
+                                Conocer el desafío
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- MISIÓN 3 -->
+                    <article class="feature-card">
+
+                        <div class="feature-card-header">
+                            <span class="feature-index">MISSION / 03</span>
+                            <span class="feature-status">DECISIONES</span>
+                        </div>
+
+                        <div class="feature-card-content">
+
+                            <span class="feature-category">NIVEL 03</span>
+
+                            <h3>Decisiones inteligentes</h3>
+
+                            <p>
+                                Enfrenta situaciones cotidianas, compara opciones y aprende a diferenciar entre necesidades y deseos.
+                            </p>
+
+                            <a href="#consejos" class="feature-card-link">
+                                Conocer el desafío
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- MISIÓN 4 -->
+                    <article class="feature-card">
+
+                        <div class="feature-card-header">
+                            <span class="feature-index">MISSION / 04</span>
+                            <span class="feature-status">OBJETIVOS</span>
+                        </div>
+
+                        <div class="feature-card-content">
+
+                            <span class="feature-category">NIVEL 04</span>
+
+                            <h3>Conquista tus metas</h3>
+
+                            <p>
+                                Define una meta financiera, organiza un plan para conseguirla y descubre la importancia de la constancia.
+                            </p>
+
+                            <a href="#consejos" class="feature-card-link">
+                                Conocer el desafío
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CÓMO FUNCIONAN -->
+        <section class="identity-section" id="como-funciona">
+
+            <div class="section-container">
+
+                <div class="learning-header">
+
+                    <div class="section-label">
+                        <span class="section-label-line"></span>
+                        SISTEMA DE PROGRESO
+                    </div>
+
+                    <h2 class="section-heading">
+                        ¿CÓMO COMPLETAR
+                        <span>UNA MISIÓN?</span>
+                    </h2>
+
+                </div>
+
+                <div class="missions-list">
+
+                    <div class="missions-list-item">
+                        <span class="missions-list-number">01</span>
+
+                        <div class="missions-list-text">
+                            <h3>Selecciona un desafío</h3>
+                            <p>Escoge la misión que deseas realizar y conoce su objetivo.</p>
+                        </div>
+
+                        <span class="missions-list-arrow">↗</span>
+                    </div>
+
+                    <div class="missions-list-item">
+                        <span class="missions-list-number">02</span>
+
+                        <div class="missions-list-text">
+                            <h3>Resuelve las actividades</h3>
+                            <p>Utiliza tus conocimientos para resolver cada situación.</p>
+                        </div>
+
+                        <span class="missions-list-arrow">↗</span>
+                    </div>
+
+                    <div class="missions-list-item">
+                        <span class="missions-list-number">03</span>
+
+                        <div class="missions-list-text">
+                            <h3>Consigue experiencia</h3>
+                            <p>Aprende de tus respuestas y continúa mejorando.</p>
+                        </div>
+
+                        <span class="missions-list-arrow">↗</span>
+                    </div>
+
+                    <div class="missions-list-item">
+                        <span class="missions-list-number">04</span>
+
+                        <div class="missions-list-text">
+                            <h3>Avanza hacia nuevas metas</h3>
+                            <p>Utiliza lo aprendido en los siguientes desafíos.</p>
+                        </div>
+
+                        <span class="missions-list-arrow">↗</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONSEJOS -->
+        <section class="learning-section" id="consejos">
+
+            <div class="section-container">
+
+                <div class="learning-header">
+
+                    <div class="section-label">
+                        <span class="section-label-line"></span>
+                        CONSEJOS PARA EL JUGADOR
+                    </div>
+
+                    <h2 class="section-heading">
+                        PREPÁRATE PARA
+                        <span>SUPERAR LOS RETOS.</span>
+                    </h2>
+
+                    <p class="learning-description">
+                        Antes de comenzar, recuerda estos principios que te ayudarán a tomar mejores decisiones.
+                    </p>
+
+                </div>
+
+                <div class="learning-grid">
+
+                    <article class="learning-card">
+                        <div class="learning-card-content">
+                            <span class="learning-index">TIP / 01</span>
+                            <h3>Piensa antes de gastar</h3>
+                            <p>
+                                Analiza si una compra es realmente necesaria antes de utilizar tu dinero.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="learning-card">
+                        <div class="learning-card-content">
+                            <span class="learning-index">TIP / 02</span>
+                            <h3>Organiza tus recursos</h3>
+                            <p>
+                                Distribuye tus ingresos y mantén un control de tus gastos.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="learning-card">
+                        <div class="learning-card-content">
+                            <span class="learning-index">TIP / 03</span>
+                            <h3>Mantén tus objetivos</h3>
+                            <p>
+                                Sé constante con tus metas y aprende de cada experiencia.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FINAL -->
+        <section class="final-cta-section">
+
+            <div class="section-container">
+
+                <div class="final-cta-panel">
+
+                    <div class="final-cta-background">
+                        <div class="final-cta-glow"></div>
+                        <div class="final-cta-grid"></div>
+                    </div>
+
+                    <div class="final-cta-content">
+
+                        <div class="final-cta-label">
+                            <span class="final-cta-indicator"></span>
+                            TU AVENTURA CONTINÚA
+                        </div>
+
+                        <h2>
+                            ¿ESTÁS LISTO PARA
+                            <span>EL SIGUIENTE DESAFÍO?</span>
+                        </h2>
+
+                        <p>
+                            Cada misión es una oportunidad para aprender algo nuevo. Demuestra tus habilidades y conviértete en un experto en educación financiera.
+                        </p>
+
+                        <a href="juego.html" class="button-primary final-cta-button">
+                            COMENZAR AVENTURA
+                            <span class="button-arrow">↗</span>
+                        </a>
+
+                        <div class="final-cta-signature">
+                            <span>EXPLORE</span>
+                            <span class="signature-dot">•</span>
+                            <span>LEARN</span>
+                            <span class="signature-dot">•</span>
+                            <span>EVOLVE</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="section-container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand-column">
+
+                    <a href="Save_quest.html" class="brand footer-brand">
+
+                        <div class="brand-symbol">
+                            <span class="brand-symbol-letter">S</span>
+                            <span class="brand-symbol-orbit"></span>
+                        </div>
+
+                        <div class="brand-name">
+                            <span>SAVE</span>
+                            <span>QUEST</span>
+                        </div>
+
+                    </a>
+
+                    <p class="footer-description">
+                        Una nueva forma de aprender sobre dinero.
+                        Una nueva aventura para construir un futuro.
+                    </p>
+
+                    <span class="footer-system-label">
+                        FINANCIAL GAME PROJECT / 2026
+                    </span>
+
+                </div>
+
+                <div class="footer-navigation-column">
+
+                    <h3>EXPLORAR</h3>
+
+                    <a href="Save_quest.html">Inicio</a>
+                    <a href="juego.html">El Juego</a>
+                    <a href="universo.html">Universo</a>
+                    <a href="misiones.html">Misiones</a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p class="copyright">
+                    © 2026 SAVE QUEST. TODOS LOS DERECHOS RESERVADOS
+                </p>
+
+                <div class="footer-system-status">
+                    <span class="footer-status-dot"></span>
+                    SAVE QUEST SYSTEM
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

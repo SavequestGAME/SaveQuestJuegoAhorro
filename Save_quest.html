@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAVE QUEST - Your Future, Your Mission </title>
+    <meta name="description" content="SAVE QUEST, una aventura interactiva donde aprenderás a ahorrar, tomar decisiones financieras, superar desafíos y alcanzar tus metas.">
+    <meta name="theme-color" content="#050914">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="ambient-background" aria-hidden="true">
+        <div class="ambient-light ambient-light-blue"></div>
+        <div class="ambient-light ambient-light-cyan"></div>
+        <div class="ambient-grid"></div>
+    </div>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="Save_quest.html" class="brand" aria-label="SAVE QUEST inicio">
+                <div class="brand-symbol">
+                    <span class="brand-symbol-letter">S</span>
+                    <span class="brand-symbol-orbit"></span>
+                </div>
+                <div class="brand-name">
+                    <span>SAVE</span>
+                    <span>QUEST</span>
+                </div>
+            </a>
+
+            <nav class="main-navigation" aria-label="Navegación principal">
+                <a href="Save_quest.html" class="navigation-link active">
+                    Inicio
+                </a>
+                <a href="juego.html" class="navigation-link">
+                    El Juego
+                </a>
+                <a href="universo.html" class="navigation-link">
+                    Universo
+                </a>
+                <a href="misiones.html" class="navigation-link">
+                    Misiones
+                </a>
+                <a href="aprendizaje.html" class="navigation-link">
+                    Aprende
+                </a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="juego.html" class="header-play-button">
+                    <span>Entrar al Juego</span>
+                    <span class="button-arrow">↗</span>
+                </a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero-section" id="inicio">
+            <div class="hero-environment" aria-hidden="true">
+                <div class="hero-glow hero-glow-primary"></div>
+                <div class="hero-glow hero-glow-secondary"></div>
+                <div class="hero-grid"></div>
+            </div>
+            <div class="hero-layout">
+                <div class="hero-content">
+                    <div class="hero-eyebrow">
+                        <span class="eyebrow-indicator"></span>
+                        <span>UNA NUEVA ERA DEL APRENDIZAJE</span>
+                    </div>
+                    <h1 class="hero-title">
+                        TU DINERO. 
+                        <span>TUS DECISIONES.</span>
+                        <span class="hero-title-accent">TU FUTURO.</span>
+                    </h1>
+                    <p class="hero-description">
+                        El futuro no se construye de la noche a la mañana. Aprende a administrar tus recursos, toma decisiones, supera desafíos y transforma el ahorro en una aventura.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="juego.html" class="button-primary">
+                            <span class="button-play-icon">▶</span>
+                            <span>INICIAR AVENTURA</span>
+                            <span class="button-arrow">↗</span>
+                        </a>
+                        <a href="#universo" class="button-secondary">
+                            <span>DESCUBRIR SAVE QUEST</span>
+                            <span class="button-arrow">↓</span>
+                        </a>
+                    </div>
+                    <div class="hero-metrics">
+                        <div class="hero-metric">
+                            <span class="metric-value">01</span>
+                            <span class="metric-label">Aprende</span>
+                        </div>
+                        <div class="metric-separator"></div>
+                        <div class="hero-metric">
+                            <span class="metric-value">02</span>
+                            <span class="metric-label">Decide</span>
+                        </div>
+                        <div class="metric-separator"></div>
+                        <div class="hero-metric">
+                            <span class="metric-value">03</span>
+                            <span class="metric-label">Progresa</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-showcase">
+                    <div class="showcase-frame">
+                        <div class="showcase-header">
+                            <div class="showcase-brand">
+                                <span class="showcase-brand-dot"></span>
+                                <span>SQ / PLAYER SYSTEM</span>
+                            </div>
+
+                            <div class="showcase-live">
+                                <span class="live-dot"></span>
+                                <span>ONLINE</span>
+                            </div>
+                        </div>
+
+                        <div class="showcase-artwork">
+                            <img src="img/hero-character.png" alt="Personaje explorador del universo SAVE QUEST" class="hero-character-image">
+                            <div class="artwrok-overlay"></div>
+                            <div class="artwork-caption">
+                                <span class="artwork-caption-label">TU AVENTURA COMIENZA AQUI</span>
+                                <span class="artwork-caption-title">CONTRUYE TU FUTURO</span>
+                            </div>
+                            <div class="artwork-coordinate">
+                                SQ-001 / 2026
+                            </div>
+                        </div>
+
+                        <div class="showcase-data">
+                            <div class="showcase-data-heading">
+                                <span>PLAYER OVERVIEW</span>
+                                <span class="data-heading-icon">⌁</span>
+                            </div>
+
+                            <div class="player-level">
+                                <div class="player-level-info">
+                                    <div class="player-level-name">
+                                        <span class="player-level-label">
+                                            NIVEL DE EXPERIENCIA
+                                        </span>
+
+                                        <span class="player-level-value">
+                                            LVL. 01
+                                        </span>
+                                    </div>
+
+                                    <div class="player-xp">
+                                        <span>0 XP</span>
+                                        <span>1000 XP</span>
+                                    </div>
+                                </div>
+
+                                <div class="xp-progress-track">
+                                    <div class="xp-progress-fill"></div>
+                                </div>
+                            </div>
+
+                            <div class="showcase-data-grid">
+                                <div class="showcase-data-item">
+                                    <span class="data-item-icon data-icon-blue">
+                                        ◈
+                                    </span>
+
+                                    <div class="data-item-content">
+                                        <span class="data-item-label">MONEDAS</span>
+                                        <span class="data-item-value">0000</span>
+                                    </div>
+                                </div>
+
+                                <div class="showcase-data-item">
+                                    <span class="data-item-icon data-icon-gold">✦</span>
+                                    <div class="data-item-content">
+                                        <span class="data-item-label">LOGROS</span>
+                                        <span class="data-item-value">00</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="showcase-footer">
+                            <span>SISTEMA DE SAVE QUEST</span>
+                            <span>VER. 1.0</span>
+                        </div>
+                    </div>
+
+                    <div class="hud-element hud-top">
+                        <span class="hud-icon">✧</span>
+                        <div class="hud-text">
+                            <span class="hud-label">
+                                NUEVA MISIÓN
+                            </span>
+                            <span class="hud-value">
+                                El camino del ahorro
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="hud-element hud-bottom">
+                        <span class="hud-icon">↗</span>
+                        <div class="hud-text">
+                            <span class="hud-label">
+                                OBJETIVO
+                            </span>
+                            <span class="hud-value">
+                                Construye tu futuro
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-bottom-indicator">
+                <span>SCROLL PARA EXPLORAR</span>
+                <span class="indicator-line"></span>
+            </div>
+        </section>
+
+        <section class="identity-section" id="universo">
+            <div class="section-container">
+                <div class="identity-layout">
+                    <div class="identity-heading">
+                        <div class="section-label">
+                            <span class="section-label-line"></span>
+                            <span>EL UNIVERSO SAVE QUEST</span>
+                        </div>
+
+                        <h2 class="section-heading">
+                            El conocimiento 
+                            <span> es tu poder.</span>
+                        </h2>
+                    </div>
+
+                    <div class="identity-description">
+                        <p>
+                            SAVE QUEST es una experiencia interactiva que combina videojuegos y educación financiera. Aquí, cada decisión cuenta, cada reto te enseña y cada objetivo representa una nueva oportunidad para avanzar.
+                        </p>
+
+                        <a href="juego.html" class="text-link">
+                            <span>Explorar el juego</span>
+                            <span class="text-link-arrow">↗</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="identity-cards">
+                    <article class="identity-card">
+                        <span class="identity-card-index">
+                            01 / MINDSET
+                        </span>
+                        <div class="identity-card-icon">◈</div>
+                        <h3>Piensa estratégicamente</h3>
+                        <p>
+                            Aprende que cada recurso tiene un valor y que las mejores decisiones requieren planificación.
+                        </p>
+                    </article>
+
+                    <article class="identity-card">
+                        <span class="identity-card-index">
+                            02 / ACTION
+                        </span>
+
+                        <div class="identity-card-icon">⌁</div>
+                        <h3>Actúa con próposito</h3>
+                        <p>
+                            Enfrenta situaciones, organiza tus recursos y encuentra nuevas formas de alcanzar tus objetivos.
+                        </p>
+                    </article>
+
+                    <article class="identity-card">
+                        <span class="identity-card-index">
+                            03 / PROGRESS
+                        </span>
+
+                        <div class="identity-card-icon">↗</div>
+                        <h3>
+                            Construye tu progreso
+                        </h3>
+                        <p>
+                            Avanza con cada experiencia, mejora tus conocimientos y desarrolla hábitos positivos.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-section" id="caracteristicas">
+            <div class="section-container">
+                <div class="features-header">
+                    <div class="features-heading-content">
+                        <div class="section-label">
+                            <span class="section-label-line"></span>
+                            <span>SISTEMA DE JUEGO</span>
+                        </div>
+
+                        <h2 class="section-heading">
+                            Una experiencia. 
+                            <span>Infinitas posibilidades.</span>
+                        </h2>
+                    </div>
+
+                    <p class="features-header-description">
+                        Explora las herramientas que hacen de SAVE QUEST una aventura donde aprender, jugar y mejorar van de la mano.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-card-header">
+                            <span class="feature-index">
+                                SISTEMA / 01
+                            </span>
+                            <span class="feature-status">
+                                ACTIVO
+                            </span>
+                        </div>
+                        <div class="feature-visual feature-visual-money">
+                            <div class="feature-visual-circle"></div>
+                            <div class="feature-visual-symbol">$</div>
+                        </div>
+                        <div class="feature-card-content">
+                            <span class="feature-category">
+                                CONTROL FINANCIAL
+                            </span>
+                            <h3>
+                                Gestión de recursos
+                            </h3>
+                            <p>
+                                Administra tus monedas virtuales, organiza tus recursos y descubre cómo tomar mejores decisiones.
+                            </p>
+
+                            <a href="ahorro.html" class="feature-card-link">
+                                <span>Explorar sistema</span>
+                                <span>↗</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-card-header">
+                            <span class="feature-index">
+                                SISTEMA / 02
+                            </span>
+                            <span class="feature-status">
+                                ACTIVO
+                            </span>
+                        </div>
+                        <div class="feature-visual feature-visual-missions">
+                            <div class="feature-visual-circle"></div>
+                            <div class="feature-visual-symbol">
+                                ⚡
+                            </div>
+                        </div>
+
+                        <div class="feature-card-content">
+                            <span class="feature-category">
+                                CHALLENGE MODE
+                            </span>
+                            <h3>
+                                Misiones y Desafíos
+                            </h3>
+                            <p>
+                                Supera actividades, resuelve situaciones y demuestra todo lo que has aprendido en cada misión.
+                            </p>
+                            <a href="retos.html" class="feature-card-link">
+                                <span>Ver misiones</span>
+                                <span>↗</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-card-header">
+                            <span class="feature-index">
+                                SISTEMA / 03
+                            </span>
+                            <span class="feature-status">
+                                ACTIVO
+                            </span>
+                        </div>
+                        <div class="feature-visual feature-visual-goals">
+                            <div class="feature-visual-circle"></div>
+                            <div class="feature-visual-symbol">
+                                ◎
+                            </div>
+                        </div>
+                        <div class="feature-card-content">
+                            <span class="feature-category">
+                                GOAL SYSTEM
+                            </span>
+                            <h3>
+                                Objetivos de ahorro
+                            </h3>
+                            <p>
+                                Establece metas, planifica tu camino y aprende a mantenerte enfocado hasta conseguirlas 
+                            </p>
+                            <a href="ahorro.html" class="feature-card-link">
+                                <span>Crear objetivos</span>
+                                <span>↗</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-card-header">
+                            <span class="feature-index">
+                                SISTEMA / 04
+                            </span>
+                            <span class="feature-status">
+                                ACTIVO
+                            </span>
+                        </div>
+
+                        <div class="feature-visual feature-visual-missions">
+                            <div class="feature-visual-circle"></div>
+                            <div class="feature-visual-symbol">
+                                🏆
+                            </div>
+                        </div>
+                        <div class="feature-card-content">
+                            <span class="feature-category">
+                                ACHIEVEMENT SYSTEM
+                            </span>
+                            <h3>
+                                Logros y recompensas
+                            </h3>
+                            <p>
+                                Consigue medallas, gana experiencia y desbloquea recompensas por tu esfuerzo y dedicación.
+                            </p>
+                            <a href="recompensas.html" class="feature-card-link">
+                                <span>Descubrir logros</span>
+                                <span>↗</span>
+                            </a>
+                        </div>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-card-header">
+                            <span class="feature-index">
+                                SISTEMA / 05
+                            </span>
+                            <span class="feature-status">
+                                ACTIVO
+                            </span>
+                        </div>
+                        <div class="feature-visual feature-visual-progress">
+                            <div class="feature-visual-circle"></div>
+                            <div class="feature-visual-symbol">↗</div>
+                        </div>
+                        <div class="feature-card-content">
+                            <span class="feature-category">
+                                PLAYER ANALYTICS
+                            </span>
+                            <h3>
+                                Progreso y estadísticas
+                            </h3>
+                            <p>
+                                Visualiza tu evolución, revisa tus avances y descubre todo lo que has conseguido.
+                            </p>
+                            <a href="progreso.html" class="feature-card-link">
+                                <span>Ver mi progreso</span>
+                                <span>↗</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-card-header">
+                            <span class="feature-index">
+                                SISTEMA / 06
+                            </span>
+                            <span class="feature-status">
+                                ACTIVO
+                            </span>
+                        </div>
+                        <div class="feature-visual feature-visual-learning">
+                            <div class="feature-visual-circle"></div>
+                            <div class="feature-visual-symbol">✧</div>
+                        </div>
+                        <div class="feature-card-content">
+                            <span class="feature-category">
+                                KNOWLEDGE CENTER
+                            </span>
+                            <h3>
+                                Educación Financiera
+                            </h3>
+                            <p>
+                                Aprende conceptos económicos, desarrolla habilidades y lleva tus conocimientos a cada partida.  
+                            </p>
+                            <a href="aprendizaje.html" class="feature-card-link">
+                                <span>Ir a aprendizaje</span>
+                                <span>↗</span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="missions-section" id="misiones">
+            <div class="section-container">
+                <div class="missions-layout">
+                    <div class="missions-content">
+                        <div class="section-label">
+                            <span class="section-label-line"></span>
+                            <span>YOUR NEXT CHALLENGE</span>
+                        </div>
+                        <h2 class="section-heading">
+                            Cada misión
+                            <span>es una nueva oportunidad.</span>
+                        </h2>
+                        <p>
+                            Pon a prueba tus conocimientos. toma decisiones inteligentes y supera desafíos que te ayudarán a entender cómo funciona el mundo del dinero.
+                        </p>
+                    </div>
+                    <div class="missions-list">
+                        <div class="missions-list-item">
+                            <span class="missions-list-number">
+                                01
+                            </span>
+                            <div class="missions-list-text">
+                                <h3>
+                                    Planifica tus recursos.
+                                </h3>
+                                <p>
+                                    Organiza tus monedas y aprende a distribuirlas.
+                                </p>
+                            </div>
+                            <span class="missions-list-arrow">↗
+                            </span>
+                        </div>
+                        <div class="missions-list-item">
+                            <span class="missions-list-number">
+                                02
+                            </span>
+                            <div class="missions-list-text">
+                                <h3>Decide con Inteligencia</h3>
+                                <p>
+                                    Analiza las alternativas antes de tomar decisiones.
+                                </p>
+                                <span class="missions-list-arrow">↗</span>
+                            </div>
+                            <div class="missions-list-item">
+                                <span class="missions-list-number">03</span>
+                                <div class="missions-list-text">
+                                    <h3>Alcanza tus objetivos</h3>
+                                    <p>
+                                        Aprende a tomar tu enfoque y completas tus metas.
+                                    </p>
+                                </div>
+                                <span class="missions-list-arrow">↗</span>
+                            </div>
+                        </div>
+                        <a href="retos.html" class="button-primary missions-button">
+                            <span>EXPLORAR LOS DESAFÍOS</span>
+                            <span class="button-arrow">↗</span>
+                        </a>
+                    </div>
+                    <div class="missions-showcase">
+                        <div class="missions-showcase-frame">
+                            <div class="missions-screen-header">
+                                <span>QUEST TERMINAL</span>
+                                <span>01 - 03</span>
+                            </div>
+
+                            <div class="missions-screen-art">
+                                <img src="img/mission-world.png" alt="Entorno de exploración y misiones del videojuego SAVE QUEST">
+                            </div>
+
+                            <div class="mission-screen-content">
+                                <span class="mission-screen-tag">
+                                    DAILY OBJECTIVE
+                                </span>
+                                <h3>La primera decisión</h3>
+                                <p>
+                                    Aprende a diferenciar entre necesidades y deseos antes de gastar tus recursos.
+                                </p>
+
+                                <div class="mission-screen-footer">
+                                    <span>RECOMPENSA</span>
+                                    <span class="mission-reward">
+                                        +100 XP
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="learning-section" id="aprendizaje">
+            <div class="section-container">
+                <div class="learning-header">
+                    <div class="section-label">
+                        <span class="section-label-line"></span>
+                        <span>LEVEL UP YOUR KNOWLEGDE</span>
+                    </div>
+
+                    <h2 class="section-heading">
+                        Aprende hoy.
+                        <span>Decide mejor mañana.</span>
+                    </h2>
+                    <p class="learning-description">
+                        El mejor progreso no solo se mide en recompensas. También se mide en lo que aprendes, las habilidades que desarrollas y las decisiones que tomas.
+                    </p>
+                </div>
+                <div class="learning-grid">
+                    <article class="learning-card">
+                        <div class="learning-card-visual learning-saving">
+                            <span class="learning-visual-symbol">
+                                $
+                            </span>
+                        </div>
+
+                        <div class="learning-card-content">
+                            <span class="learning-index">
+                                KNOWLEGDE / 01
+                            </span>
+                            <h3>
+                                El poder del ahorro
+                            </h3>
+                            <p>
+                                Comprende cómo ahorrar, planificar tus metas y construir hábitos positivos.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="learning-card">
+                        <div class="learning-card-visual learning-budget">
+                            <span class="learning-visual-symbol">
+                                ≡
+                            </span>
+                        </div>
+                        <div class="learning-card-content">
+                            <span class="learning-index">
+                                KNOWLEDGE / 02
+                            </span>
+                            <h3>
+                                Control de gastos
+                            </h3>
+                            <p>
+                                Aprende a diferenciar necesidades de deseos y a utilizar tus recursos con responsabilidad.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="learning-card">
+                        <div class="learning-card-visual learning-decisions">
+                            <span class="learning-visual-symbol">
+                                ◇
+                            </span>
+                        </div>
+
+                        <div class="learning-card-content">
+                            <span class="learning-index">
+                                KNOWLEDGE / 03
+                            </span>
+                            <h3>
+                                Decisiones inteligentes.
+                            </h3>
+                            <p>
+                                Desarrolla pensamiento estratégico y descubre cómo elegir con mayor criterio.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="learning-bottom">
+                    <a href="aprendizaje.html" class="text-link">
+                        <span>Explorar centro de aprendizaje</span>
+                        <span class="text-link-arrow">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="final-cta-section" id="comenzar">
+            <div class="section-container">
+                <div class="final-cta-panel">
+                    <div class="final-cta-background">
+                        <div class="final-cta-glow"></div>
+                        <div class="final-cta-grid"></div>
+                    </div>
+
+                    <div class="final-cta-content">
+                        <div class="final-cta-label">
+                            <span class="final-cta-indicator"></span>
+                            <span>TU HISTORIA COMIENZA AHORA</span>
+                        </div>
+                        <h2>
+                            EL PRÓXIMO NIVEL
+                            <span>DEPENDE DE TI.</span>
+                        </h2>
+                        <p>
+                            Cada meta comienza con una decisión. 
+                            Cada aventura comienza con un primer paso.
+                            ¿Estás listo para construir tu futuro?
+                        </p>
+                        <a href="juego.html" class="button-primary final-cta-button">
+                            <span>ENTRAR A SAVE QUEST</span>
+                            <span class="button-arrow">↗</span>
+                        </a>
+                        <div class="final-cta-signature">
+                            <span>LEARN</span>
+                            <span class="signature-dot">•</span>
+                            <span>SAVE</span>
+                            <span class="signature-dot">•</span>
+                            <span>EVOLVE</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="section-container">
+            <div class="footer-main">
+                <div class="footer-brand-column">
+                    <a href="Save_quest.html" class="brand footer-brand">
+                        <div class="brand-symbol">
+                            <span class="brand-symbol-letter">S</span>
+                            <span class="brand-symbol-orbit"></span>
+                        </div>
+                        <div class="brand-name">
+                            <span>SAVE</span>
+                            <span>QUEST</span>
+                        </div>
+                    </a>
+                    <p class="footer-description">
+                        Una nueva forma de aprender sobre dinero.
+                        Una nueva aventura para construir un futuro.
+                    </p>
+                    <span class="footer-system-label">
+                        FINANCIAL GAME PROJECT / 2026 
+                    </span>
+                </div>
+                <div class="footer-navigation-column">
+                    <h3>EXPLORAR</h3>
+                    <a href="Save_quest.html">Inicio</a>
+                    <a href="juego.html">El Juego</a>
+                    <a href="universo.html">Universo</a>
+                    <a href="misiones.html">Misiones</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">
+                    © 2026 SAVE QUEST. TODOS LOS DERECHOS RESERVADOS
+                </p>
+                <div class="footer-system-status">
+                    <span class="footer-status-dot"></span>
+                    <span>SAVE QUEST SYSTEM</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
